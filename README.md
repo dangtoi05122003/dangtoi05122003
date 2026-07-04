@@ -45,6 +45,9 @@
   <img src="https://github-stats-extended.vercel.app/api?username=dangtoi05122003&show_icons=true&theme=tokyonight&hide_border=true" width="49%"/>
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=dangtoi05122003&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
 </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dangtoi05122003&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
