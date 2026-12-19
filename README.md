@@ -1,12 +1,6 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:666666&height=200&section=header&text=Dang%20Xuan%20Toi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20Backend%20Java&descSize=18&descAlignY=58&descColor=d9d9d9" 
        style="width: 100%; display: block;" />
-  <p>
-    <a href="mailto:dangtoi05122003@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-dangtoi05122003%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-    <img src="https://img.shields.io/badge/Location-%20Ha%20Noi-0078D7?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  </p>
 </div>
 
 ---
